@@ -26,7 +26,6 @@
 
 ###
 
-<h3 align="center">🎮 My GitHub Contribution Graph</h3>
 
 <picture>
   <source
@@ -41,4 +40,3 @@
     width="100%">
 </picture>
 
-_Generated with [Pacman Contribution Graph](https://github.com/abozanona/pacman-contribution-graph)._
